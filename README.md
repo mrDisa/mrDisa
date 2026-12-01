@@ -17,7 +17,7 @@ Backend development with Go and PostgreSQL: APIs, concurrent data access, and re
 
 I build backend services with **Go and PostgreSQL**. My experience includes a product project with a **six-developer team**, as well as personal applications that I develop and deploy.
 
-I focus on API design, database logic, concurrent operations, and debugging HTTP behavior. I study at **ITHub** and **School 21** and am **open to Junior Go Backend roles**.
+I focus on API design, database logic, concurrent operations, and debugging HTTP behavior. I study at **ITHub** and **School 21** and am **open to Go Backend roles**.
 
 ## Experience
 
